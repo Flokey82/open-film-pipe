@@ -1,0 +1,50 @@
+# Local runtimes, binaries, and model stores (never commit)
+/Amuse/
+/ComfyUI/
+/Claude outputs/
+/references/
+
+# Active personal projects (keep only the reusable template tracked)
+projects/*
+!projects/_template/
+
+# Project-specific ComfyUI API workflow dumps
+workflows/*.json
+
+# Model weights & checkpoints
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.onnx
+*.zip
+*.tar
+*.7z
+
+# Rendered media & audio assets
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.bmp
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+*.log

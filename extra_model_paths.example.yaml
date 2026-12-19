@@ -1,0 +1,20 @@
+# Example ComfyUI extra_model_paths.yaml for zero-duplication shared model storage.
+# Copy this file to: ComfyUI/ComfyUI/extra_model_paths.yaml
+# and replace base_path with your local shared model directory.
+
+shared_models:
+    base_path: /path/to/your/Models/
+    is_default: true
+
+    checkpoints: diffusion_models/
+    diffusion_models: diffusion_models/
+    unet: diffusion_models/
+    text_encoders: text_encoders/
+    clip: text_encoders/
+    vae: vae/
+    loras: loras/
+    controlnet: controlnet/
+    upscale_models: |
+        upscale_models/
+        components/
+    latent_upscale_models: components/
